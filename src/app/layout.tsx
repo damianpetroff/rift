@@ -2,6 +2,7 @@ import { getLatestPatch } from '@/lib/ddragon/data/versions';
 import DataProvider from '@/providers/DataProvider';
 import type { Metadata } from 'next';
 import { Open_Sans } from 'next/font/google';
+import Link from 'next/link';
 import './globals.css';
 
 const inter = Open_Sans({ subsets: ['latin'] });
@@ -26,7 +27,7 @@ export default async function RootLayout({
             <div className="flex flex-row items-center gap-4">
               <p className="font-mono text-xl tracking-wider uppercase">Rift</p>
               <nav className="flex gap-4 text-white">
-                <a href="/">Home</a>
+                <Link href="/">Home</Link>
               </nav>
             </div>
             <p className="text-normal text-slate-400">{patch}</p>
