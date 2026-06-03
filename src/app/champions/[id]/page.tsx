@@ -45,7 +45,7 @@ export default async function Page({ params }: PageProps) {
         </div>
         <div className="flex flex-col gap-4">
           <section className="max-w-4xl text-left">
-            <p className="text-sm text-gray-500 italic">"{champion.lore}"</p>
+            <p className="text-sm text-gray-500 italic">{champion.lore}</p>
           </section>
           <section>
             <h3 className="text-lg font-semibold">Rôles</h3>
